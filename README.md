@@ -2,7 +2,6 @@
 
 > ⚠️ **Beta Notice**: This template demonstrates MCP functionality that is currently in beta and not yet widely available to all developers. The functionality shown here is being tested and may change before general availability.
 
-
 This Bolt for JavaScript template demonstrates how to build [AI Apps](https://docs.slack.dev/ai/) in Slack that leverage the Slack MCP server.
 
 Models from [OpenAI](https://openai.com) are used and can be customized for prompts of all kinds.
@@ -98,7 +97,6 @@ _Note: the `SLACK_INSTALL_URL` is where users initiate the installation of the a
 ```zsh
 OPENAI_API_KEY=YOUR_OPEN_API_KEY
 ```
-
 
 ### Local Project
 
